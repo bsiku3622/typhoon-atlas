@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@studio-baeks/paper-ui':
-        specifier: ^0.1.4
-        version: 0.1.4(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: ^0.2.0
+        version: 0.2.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       d3-geo:
         specifier: ^3.1.1
         version: 3.1.1
@@ -561,8 +561,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@studio-baeks/paper-ui@0.1.4':
-    resolution: {integrity: sha512-HPa8a53FA2D4D8UbnRNwuvJ9ewxdOkSHSrIEVzjux/hB+H93sBIJhQGwXLQabch+tfpVCPeWT4G6auAcSjcGUA==}
+  '@studio-baeks/paper-ui@0.2.0':
+    resolution: {integrity: sha512-aX4pWxo0EGZ8H50a/9DiHckPljXQv/DfpRD5zjUBDvO6o7OzyFLzzhK4bNVtVTnnMTQaKYZ7O8EhsAawjcu/cw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -1282,7 +1282,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.5':
     optional: true
 
-  '@studio-baeks/paper-ui@0.1.4(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+  '@studio-baeks/paper-ui@0.2.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
       '@internationalized/date': 3.12.4
       '@react-aria/calendar': 3.10.1(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
